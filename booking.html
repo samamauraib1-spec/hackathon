@@ -1,0 +1,161 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Service - Sahulat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="logo-text">Sahulat</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="booking.html" class="active-link">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Subpage Banner -->
+  <section class="subpage-hero">
+    <div class="container">
+      <h1>Book Your Service</h1>
+      <p>Schedule an appointment with our verified local professionals in just a few clicks.</p>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="booking-section">
+    <div class="container">
+      <div class="booking-wrapper">
+        <div class="booking-header">
+          <h2>Service Booking Form</h2>
+          <p>Please provide accurate contact and address details for timely arrival.</p>
+        </div>
+
+        <form action="#booked" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="serviceCategory">Service Category *</label><br><br>
+              <select id="serviceCategory" required>
+                <option value="">-- Select Category --</option><br><br>
+                <option>Home Services (Electrician / AC / Plumber)</option><br><br>
+                <option>Health (Nursing / Lab Test / Doctor)</option><br><br>
+                <option>Bills & Top-ups</option><br><br>
+                <option>Education (Home Tutor / Quran)</option><br><br>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="providerSelect">Select Provider *</label><br><br>
+              <select id="providerSelect" required>
+                <option value="">-- Choose Provider --</option><br><br>
+                <option>Usman Electrical & AC Works</option><br><br>
+                <option>Dr. Ayesha Home Care Clinic</option><br><br>
+                <option>Al-Madina EasyLoad & Bill Point</option><br><br>
+                <option>Bright Future Home Tutors</option><br><br>
+                <option>Karachi Rapid Plumbing</option><br><br>
+                <option>City Diagnostics Mobile Lab</option><br><br>
+                <option>QuickPay Digital Kiosk</option><br><br>
+                <option>Sir Bilal English & Quran Academy</option><br><br>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="customerName">Your Full Name *</label><br><br>
+              <input type="text" id="customerName" placeholder="e.g., Ayesha Khan" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customerPhone">Phone / WhatsApp Number *</label><br><br>
+              <input type="tel" id="customerPhone" placeholder="e.g., 0300-1234567" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingArea">Your Area *</label><br><br>
+              <select id="bookingArea" required>
+                <option value="">-- Select Area --</option><br><br>
+                <option>Shah Faisal Colony</option><br><br>
+                <option>Gulshan-e-Iqbal</option><br><br>
+                <option>PECHS</option><br><br>
+                <option>DHA</option><br><br>
+                <option>North Nazimabad</option><br><br>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="bookingDate">Preferred Date *</label><br><br>
+              <input type="date" id="bookingDate" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="customerAddress">Complete Home Address *</label><br><br>
+            <input type="text" id="customerAddress" placeholder="House #, Street #, Block / Sector..." required />
+          </div>
+
+          <div class="form-group">
+            <label for="serviceNotes">Problem / Service Details (Optional)</label><br><br>
+            <textarea id="serviceNotes" rows="3" placeholder="Briefly describe what help you need..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Confirm Booking</button><br><br>
+        </form>
+
+        <!-- Pure CSS Confirmation Message -->
+        <div id="booked" class="confirmation-box"><br><br>
+          <div class="confirm-icon">✅</div><br><br>
+          <h2>Booking Request Confirmed!</h2><br><br>
+          <p>Thank you! Our team has received your booking request and will call you shortly to confirm timing.</p><br><br>
+          <a href="providers.html" class="btn-book">Browse More Providers</a><br><br>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3 class="footer-logo">Sahulat</h3><br><br>
+        <p>Connecting communities with reliable everyday service providers.</p><br><br>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sahulat. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+</body>
+</html>

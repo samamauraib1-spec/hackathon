@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Providers - Sahulat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="logo-text">Sahulat</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html" class="active-link">Providers</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Subpage Banner -->
+  <section class="subpage-hero">
+    <div class="container">
+      <h1>Verified Service Providers</h1>
+      <p>Filter by category to find trusted professionals in your neighborhood.</p>
+    </div>
+  </section>
+
+  <!-- Provider Listing Section -->
+  <section class="providers-section">
+    <div class="container">
+
+      <!-- Pure CSS Filter Radio Buttons -->
+      <input type="radio" name="category-filter" id="filter-all" class="filter-radio" checked />
+      <input type="radio" name="category-filter" id="filter-home" class="filter-radio" />
+      <input type="radio" name="category-filter" id="filter-health" class="filter-radio" />
+      <input type="radio" name="category-filter" id="filter-bills" class="filter-radio" />
+      <input type="radio" name="category-filter" id="filter-education" class="filter-radio" />
+
+      <!-- Filter Labels Bar -->
+      <div class="filter-tabs">
+        <label for="filter-all" class="filter-tab">All Providers (8)</label>
+        <label for="filter-home" class="filter-tab">Home Services</label>
+        <label for="filter-health" class="filter-tab">Health</label>
+        <label for="filter-bills" class="filter-tab">Bills & Top-ups</label>
+        <label for="filter-education" class="filter-tab">Education</label>
+      </div>
+
+      <!-- Provider Cards Grid -->
+      <div class="provider-grid">
+
+        <!-- Card 1 -->
+        <div class="provider-card cat-home">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">Usman Electrical & AC Works</h3>
+              <span class="verified-badge">✔ Verified</span>
+            </div>
+            <span class="service-tag">Electrician & AC Repair</span>
+            <p class="areas-list"><strong>Areas:</strong> Shah Faisal Colony, Gulshan-e-Iqbal</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.9</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="provider-card cat-health">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">Dr. Ayesha Home Care Clinic</h3>
+              <span class="verified-badge">✔ Verified</span>
+            </div>
+            <span class="service-tag">Home Nursing & Physician</span>
+            <p class="areas-list"><strong>Areas:</strong> PECHS, DHA, Shah Faisal Colony</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.8</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="provider-card cat-bills">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">Al-Madina EasyLoad & Bill Point</h3>
+              <span class="verified-badge">✔ Verified</span>
+            </div>
+            <span class="service-tag">Utility Bills & Mobile Top-ups</span>
+            <p class="areas-list"><strong>Areas:</strong> Shah Faisal Colony, North Nazimabad</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.7</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="provider-card cat-education">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">Bright Future Home Tutors</h3>
+              <span class="verified-badge">✔ Verified</span>
+            </div>
+            <span class="service-tag">Math & Science Home Tutoring</span>
+            <p class="areas-list"><strong>Areas:</strong> Gulshan-e-Iqbal, PECHS</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.9</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="provider-card cat-home">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">Karachi Rapid Plumbing</h3>
+            </div>
+            <span class="service-tag">Plumber & Water Tank Cleaning</span>
+            <p class="areas-list"><strong>Areas:</strong> DHA, PECHS</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.5</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="provider-card cat-health">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">City Diagnostics Mobile Lab</h3>
+              <span class="verified-badge">✔ Verified</span>
+            </div>
+            <span class="service-tag">Home Blood Sample Collection</span>
+            <p class="areas-list"><strong>Areas:</strong> Gulshan-e-Iqbal, Shah Faisal Colony</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.8</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="provider-card cat-bills">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">QuickPay Digital Kiosk</h3>
+              <span class="verified-badge">✔ Verified</span>
+            </div>
+            <span class="service-tag">K-Electric, SSGC & Internet Bills</span>
+            <p class="areas-list"><strong>Areas:</strong> DHA, Gulshan-e-Iqbal</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.7</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="provider-card cat-education">
+          <div>
+            <div class="card-top">
+              <h3 class="provider-name">Sir Bilal English & Quran Academy</h3>
+            </div>
+            <span class="service-tag">Spoken English & Quran Tajweed</span>
+            <p class="areas-list"><strong>Areas:</strong> Shah Faisal Colony, North Nazimabad</p>
+          </div>
+          <div class="card-footer">
+            <span class="rating">★ 4.6</span>
+            <a href="booking.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3 class="footer-logo">Sahulat</h3>
+        <p>Connecting communities with reliable everyday service providers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sahulat. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+</body>
+</html>
